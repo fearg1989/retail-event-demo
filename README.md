@@ -66,10 +66,3 @@ El proyecto incluye una suite de pruebas que valida tanto la lógica aislada com
 - **Integration Tests**: Utilizan `CountDownLatch` para verificar que la cadena completa de eventos asíncronos se completa correctamente bajo carga simulada.
 
 ---
-
-## 👔 Pitch de Venta (Tech Lead)
-
-Este proyecto ha sido diseñado pensando en la **escalabilidad real**. Algunos puntos clave para una defensa técnica:
-- **Desacoplamiento**: Cambiar el motor de persistencia o el bus de eventos (ej. a Kafka o AWS EventBridge) solo requiere añadir un adaptador, sin modificar una sola línea de código de negocio.
-- **Performance**: Gracias a los Virtual Threads, el sistema escala verticalmente de forma eficiente, manejando picos de demanda retail sin saturar el pool de hilos del servidor.
-- **Mantenibilidad**: La estructura de carpetas y la inversión de dependencia facilitan el trabajo en equipo paralelo y reducen la deuda técnica.
